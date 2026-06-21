@@ -1,0 +1,28 @@
+{
+  "name": "ipqi-workbench",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "An In-Process Quality Improvement (IPQI) line-transformation workbench: build a Stream-of-Variation model and use it to predict, diagnose, and compensate.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -b --noEmit"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "reactflow": "^11.11.4"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}
