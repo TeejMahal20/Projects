@@ -57,7 +57,7 @@ export function msaGate(variable: ProcessVariable): GateResult {
 // --- Capability --------------------------------------------------------------
 
 export interface CapabilityObservation {
-  variableId: string;
+  variableId?: string;
   mean: number;
   sigma: number;
   requirement?: number; // Cpk floor; default 1.33
